@@ -1,0 +1,2590 @@
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.62008890017853]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up button #1 from button inventory grid
+Vacuum On
+Pick N Place: Picked up [button] from slot [1]
+Placing component [button] in Coordinates: [182.8480250909045, -405.1683255468033, 150.12008890017853]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up led #1 from led inventory grid
+Vacuum On
+Pick N Place: Picked up [led] from slot [1]
+Placing component [led] in Coordinates: [237.97872509090453, -356.38762554680335, 144.12008890017853]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #2 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [2]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.83008890017842]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up button #2 from button inventory grid
+Vacuum On
+Pick N Place: Picked up [button] from slot [2]
+Placing component [button] in Coordinates: [182.8480250909045, -405.1683255468033, 150.33008890017842]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up led #2 from led inventory grid
+Vacuum On
+Pick N Place: Picked up [led] from slot [2]
+Placing component [led] in Coordinates: [237.97872509090453, -356.38762554680335, 144.33008890017842]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #3 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [3]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.83008890017842]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up button #3 from button inventory grid
+Vacuum On
+Pick N Place: Picked up [button] from slot [3]
+Placing component [button] in Coordinates: [182.8480250909045, -405.1683255468033, 150.33008890017842]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up led #3 from led inventory grid
+Vacuum On
+Pick N Place: Picked up [led] from slot [3]
+Placing component [led] in Coordinates: [237.97872509090453, -356.38762554680335, 144.33008890017842]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.68008890017848]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up button #1 from button inventory grid
+Vacuum On
+Pick N Place: Picked up [button] from slot [1]
+Placing component [button] in Coordinates: [182.8480250909045, -405.1683255468033, 150.18008890017848]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up led #1 from led inventory grid
+Vacuum On
+Pick N Place: Picked up [led] from slot [1]
+Placing component [led] in Coordinates: [237.97872509090453, -356.38762554680335, 144.18008890017848]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.66008890017852]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up button #1 from button inventory grid
+Vacuum On
+Pick-and-Place nozzle WARNING: Max depth inside grid pocket reached!
+Pick N Place: Failed to pickup button in slot #1, moving to next slot to attempt pickup
+Vacuum  Off
+Pick N Place: Failed to pickup button in slot #2, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup button in slot #3, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup button in slot #4, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup button in slot #5, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup button in slot #6, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup button in slot #7, moving to next slot to attempt pickup
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick-and-Place nozzle WARNING: Max depth inside grid pocket reached!
+Pick N Place: Failed to pickup battery in slot #1, moving to next slot to attempt pickup
+Vacuum  Off
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.66008890017852]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up button #1 from button inventory grid
+Vacuum On
+Pick N Place: Picked up [button] from slot [1]
+Placing component [button] in Coordinates: [182.8480250909045, -405.1683255468033, 150.16008890017852]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up led #1 from led inventory grid
+Vacuum On
+Pick N Place: Picked up [led] from slot [1]
+Placing component [led] in Coordinates: [237.97872509090453, -356.38762554680335, 144.16008890017852]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.54008890017855]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up button #1 from button inventory grid
+Vacuum On
+Pick N Place: Picked up [button] from slot [1]
+Placing component [button] in Coordinates: [182.8480250909045, -405.1683255468033, 150.04008890017855]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up led #1 from led inventory grid
+Vacuum On
+Pick N Place: Picked up [led] from slot [1]
+Placing component [led] in Coordinates: [237.97872509090453, -356.38762554680335, 144.04008890017855]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #2 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [2]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.54008890017855]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up button #2 from button inventory grid
+Vacuum On
+Pick N Place: Picked up [button] from slot [2]
+Placing component [button] in Coordinates: [182.8480250909045, -405.1683255468033, 150.04008890017855]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up led #2 from led inventory grid
+Vacuum On
+Pick N Place: Picked up [led] from slot [2]
+Placing component [led] in Coordinates: [237.97872509090453, -356.38762554680335, 144.04008890017855]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #3 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [3]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.54008890017855]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up button #3 from button inventory grid
+Vacuum On
+Pick N Place: Picked up [button] from slot [3]
+Placing component [button] in Coordinates: [182.8480250909045, -405.1683255468033, 150.04008890017855]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up led #3 from led inventory grid
+Vacuum On
+Pick N Place: Picked up [led] from slot [3]
+Placing component [led] in Coordinates: [237.97872509090453, -356.38762554680335, 144.04008890017855]
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.54008890017855]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up button #1 from button inventory grid
+Vacuum On
+Pick N Place: Picked up [button] from slot [1]
+Placing component [button] in Coordinates: [182.8480250909045, -405.1683255468033, 150.04008890017855]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up led #1 from led inventory grid
+Vacuum On
+Pick N Place: Picked up [led] from slot [1]
+Placing component [led] in Coordinates: [237.97872509090453, -356.38762554680335, 144.04008890017855]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #2 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [2]
+Placing component [battery] in Coordinates: [232.64802509090453, -406.1683255468033, 143.54008890017855]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up button #2 from button inventory grid
+Vacuum On
+Pick N Place: Picked up [button] from slot [2]
+Placing component [button] in Coordinates: [181.8480250909045, -406.1683255468033, 150.04008890017855]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up led #2 from led inventory grid
+Vacuum On
+Pick N Place: Picked up [led] from slot [2]
+Placing component [led] in Coordinates: [236.97872509090453, -357.38762554680335, 144.04008890017855]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #3 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [3]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.54008890017855]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up button #3 from button inventory grid
+Vacuum On
+Pick N Place: Picked up [button] from slot [3]
+Placing component [button] in Coordinates: [182.8480250909045, -405.1683255468033, 150.04008890017855]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up led #3 from led inventory grid
+Vacuum On
+Pick N Place: Picked up [led] from slot [3]
+Placing component [led] in Coordinates: [237.97872509090453, -356.38762554680335, 144.04008890017855]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #4 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [4]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.54008890017855]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up button #4 from button inventory grid
+Vacuum On
+Pick N Place: Picked up [button] from slot [4]
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #5 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [5]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.54008890017855]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up button #5 from button inventory grid
+Vacuum On
+Pick N Place: Picked up [button] from slot [5]
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.54008890017855]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up button #1 from button inventory grid
+Vacuum On
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.54008890017855]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up button #1 from button inventory grid
+Vacuum On
+Pick N Place: Picked up [button] from slot [1]
+Placing component [button] in Coordinates: [182.8480250909045, -405.1683255468033, 150.04008890017855]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up led #1 from led inventory grid
+Vacuum On
+Pick N Place: Picked up [led] from slot [1]
+Placing component [led] in Coordinates: [237.97872509090453, -356.38762554680335, 144.04008890017855]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #2 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [2]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.54008890017855]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up button #2 from button inventory grid
+Vacuum On
+Pick N Place: Picked up [button] from slot [2]
+Placing component [button] in Coordinates: [182.8480250909045, -405.1683255468033, 150.04008890017855]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up led #2 from led inventory grid
+Vacuum On
+Pick N Place: Picked up [led] from slot [2]
+Placing component [led] in Coordinates: [237.97872509090453, -356.38762554680335, 144.04008890017855]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick N Place: Failed to pickup led in slot #2, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup led in slot #3, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup led in slot #4, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup led in slot #5, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup led in slot #6, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup led in slot #7, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup led in slot #8, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup led in slot #9, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup led in slot #2, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup led in slot #3, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup led in slot #4, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup led in slot #5, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup led in slot #6, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup led in slot #7, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup led in slot #8, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup button in slot #2, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup led in slot #3, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup led in slot #5, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup led in slot #11, moving to next slot to attempt pickup
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.73008890017843]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up button #1 from button inventory grid
+Vacuum On
+Pick-and-Place nozzle WARNING: Max depth inside grid pocket reached!
+Pick N Place: Failed to pickup button in slot #1, moving to next slot to attempt pickup
+Vacuum  Off
+Pick N Place: Failed to pickup button in slot #2, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup button in slot #3, moving to next slot to attempt pickup
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #2 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [2]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.73008890017843]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up button #4 from button inventory grid
+Vacuum On
+Pick N Place: Picked up [button] from slot [4]
+Placing component [button] in Coordinates: [182.8480250909045, -405.1683255468033, 150.23008890017843]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up led #1 from led inventory grid
+Vacuum On
+Pick-and-Place nozzle WARNING: Max depth inside grid pocket reached!
+Pick N Place: Failed to pickup led in slot #1, moving to next slot to attempt pickup
+Vacuum  Off
+Placing component [led] in Coordinates: [237.97872509090453, -356.38762554680335, 144.13008890017844]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #3 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [3]
+Placing component [battery] in Coordinates: [263.37872509090454, -375.4376255468033, 143.73008890017843]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up button #5 from button inventory grid
+Vacuum On
+Pick N Place: Picked up [button] from slot [5]
+Placing component [button] in Coordinates: [182.8480250909045, -405.1683255468033, 150.23008890017843]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up led #3 from led inventory grid
+Vacuum On
+Pick-and-Place nozzle WARNING: Max depth inside grid pocket reached!
+Pick N Place: Failed to pickup led in slot #3, moving to next slot to attempt pickup
+Vacuum  Off
+Placing component [led] in Coordinates: [237.97872509090453, -356.38762554680335, 144.13008890017844]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [263.37872509090454, -375.4376255468033, 143.73008890017843]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up button #1 from button inventory grid
+Vacuum On
+Pick N Place: Picked up [button] from slot [1]
+Placing component [button] in Coordinates: [182.8480250909045, -405.1683255468033, 150.23008890017843]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up led #1 from led inventory grid
+Vacuum On
+Pick-and-Place nozzle WARNING: Max depth inside grid pocket reached!
+Pick N Place: Failed to pickup led in slot #1, moving to next slot to attempt pickup
+Vacuum  Off
+Placing component [led] in Coordinates: [237.97872509090453, -356.38762554680335, 144.13008890017844]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [263.37872509090454, -375.4376255468033, 143.73008890017843]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up button #1 from button inventory grid
+Vacuum On
+Pick N Place: Failed to pickup button in slot #1, moving to next slot to attempt pickup
+Vacuum  Off
+Pick N Place: Failed to pickup button in slot #2, moving to next slot to attempt pickup
+Placing component [button] in Coordinates: [182.8480250909045, -405.1683255468033, 150.23008890017843]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up led #1 from led inventory grid
+Vacuum On
+Pick-and-Place nozzle WARNING: Max depth inside grid pocket reached!
+Pick N Place: Failed to pickup led in slot #1, moving to next slot to attempt pickup
+Vacuum  Off
+Pick N Place: Failed to pickup led in slot #2, moving to next slot to attempt pickup
+Placing component [led] in Coordinates: [237.97872509090453, -356.38762554680335, 144.13008890017844]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [263.37872509090454, -375.4376255468033, 143.73008890017843]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up button #1 from button inventory grid
+Vacuum On
+Pick N Place: Picked up [button] from slot [1]
+Placing component [button] in Coordinates: [182.8480250909045, -405.1683255468033, 150.23008890017843]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up led #1 from led inventory grid
+Vacuum On
+Pick-and-Place nozzle WARNING: Max depth inside grid pocket reached!
+Pick N Place: Failed to pickup led in slot #1, moving to next slot to attempt pickup
+Vacuum  Off
+Placing component [led] in Coordinates: [237.97872509090453, -356.38762554680335, 144.13008890017844]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #2 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [2]
+Placing component [battery] in Coordinates: [263.37872509090454, -375.4376255468033, 143.73008890017843]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up button #2 from button inventory grid
+Vacuum On
+Pick-and-Place nozzle WARNING: Max depth inside grid pocket reached!
+Pick N Place: Failed to pickup button in slot #2, moving to next slot to attempt pickup
+Vacuum  Off
+Pick N Place: Failed to pickup button in slot #3, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup button in slot #4, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup button in slot #5, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup button in slot #6, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup button in slot #7, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup button in slot #8, moving to next slot to attempt pickup
+ComponentInventory ERROR: button inventory is empty! Please refill
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #3 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [3]
+Placing component [battery] in Coordinates: [263.37872509090454, -375.4376255468033, 143.73008890017843]
+Placed Component Successfully
+ComponentInventory ERROR: button inventory is empty! Please refill
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [263.37872509090454, -375.4376255468033, 143.73008890017843]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up button #1 from button inventory grid
+Vacuum On
+Pick N Place: Picked up [button] from slot [1]
+Placing component [button] in Coordinates: [182.8480250909045, -405.1683255468033, 150.23008890017843]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up led #1 from led inventory grid
+Vacuum On
+Pick-and-Place nozzle WARNING: Max depth inside grid pocket reached!
+Pick N Place: Failed to pickup led in slot #1, moving to next slot to attempt pickup
+Vacuum  Off
+Pick N Place: Failed to pickup led in slot #2, moving to next slot to attempt pickup
+Placing component [led] in Coordinates: [237.97872509090453, -356.38762554680335, 144.13008890017844]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #2 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [2]
+Placing component [battery] in Coordinates: [263.37872509090454, -375.4376255468033, 143.73008890017843]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up button #2 from button inventory grid
+Vacuum On
+Pick N Place: Picked up [button] from slot [2]
+Placing component [button] in Coordinates: [182.8480250909045, -405.1683255468033, 150.23008890017843]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up led #4 from led inventory grid
+Vacuum On
+Pick-and-Place nozzle WARNING: Max depth inside grid pocket reached!
+Pick N Place: Failed to pickup led in slot #4, moving to next slot to attempt pickup
+Vacuum  Off
+Pick N Place: Failed to pickup led in slot #5, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup led in slot #6, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup led in slot #7, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup led in slot #8, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup led in slot #9, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup led in slot #10, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup led in slot #11, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup led in slot #12, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup led in slot #13, moving to next slot to attempt pickup
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick-and-Place nozzle WARNING: Max depth inside grid pocket reached!
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [263.37872509090454, -375.4376255468033, 143.73008890017843]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up button #1 from button inventory grid
+Vacuum On
+Pick N Place: Picked up [button] from slot [1]
+Placing component [button] in Coordinates: [182.8480250909045, -405.1683255468033, 150.23008890017843]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up led #1 from led inventory grid
+Vacuum On
+Pick N Place: Picked up [led] from slot [1]
+Placing component [led] in Coordinates: [237.97872509090453, -356.38762554680335, 144.13008890017844]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #2 from battery inventory grid
+Vacuum On
+Pick-and-Place nozzle WARNING: Max depth inside grid pocket reached!
+Pick N Place: Failed to pickup battery in slot #2, moving to next slot to attempt pickup
+Vacuum  Off
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.73008890017843]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up button #2 from button inventory grid
+Vacuum On
+Pick N Place: Picked up [button] from slot [2]
+Placing component [button] in Coordinates: [182.8480250909045, -405.1683255468033, 150.23008890017843]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up led #2 from led inventory grid
+Vacuum On
+Pick N Place: Picked up [led] from slot [2]
+Placing component [led] in Coordinates: [237.97872509090453, -356.38762554680335, 144.13008890017844]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick-and-Place nozzle WARNING: Max depth inside grid pocket reached!
+Pick N Place: Failed to pickup battery in slot #1, moving to next slot to attempt pickup
+Vacuum  Off
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.73008890017843]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up button #1 from button inventory grid
+Vacuum On
+Pick-and-Place nozzle WARNING: Max depth inside grid pocket reached!
+Pick N Place: Failed to pickup button in slot #1, moving to next slot to attempt pickup
+Vacuum  Off
+Pick N Place: Failed to pickup button in slot #2, moving to next slot to attempt pickup
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.5700889001785]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up buzzer #1 from buzzer inventory grid
+Vacuum On
+Pick N Place: Picked up [buzzer] from slot [1]
+Placing component [buzzer] in Coordinates: [182.8480250909045, -345.7069255468033, 152.3700889001785]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up button #1 from button inventory grid
+Vacuum On
+Pick N Place: Picked up [button] from slot [1]
+Placing component [button] in Coordinates: [237.97872509090453, -362.7376255468033, 149.87008890017847]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #2 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [2]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.5700889001785]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up buzzer #2 from buzzer inventory grid
+Vacuum On
+Pick N Place: Picked up [buzzer] from slot [2]
+Placing component [buzzer] in Coordinates: [182.8480250909045, -345.7069255468033, 152.3700889001785]
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.5700889001785]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up buzzer #1 from buzzer inventory grid
+Vacuum On
+Pick N Place: Picked up [buzzer] from slot [1]
+Placing component [buzzer] in Coordinates: [182.8480250909045, -405.1683255468033, 152.17008890017848]
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #2 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [2]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.5700889001785]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up buzzer #2 from buzzer inventory grid
+Vacuum On
+Pick N Place: Picked up [buzzer] from slot [2]
+Placing component [buzzer] in Coordinates: [182.8480250909045, -405.1683255468033, 152.17008890017848]
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #3 from battery inventory grid
+Vacuum On
+Pick-and-Place nozzle WARNING: Max depth inside grid pocket reached!
+Pick N Place: Failed to pickup battery in slot #3, moving to next slot to attempt pickup
+Vacuum  Off
+Pick N Place: Failed to pickup battery in slot #4, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup battery in slot #5, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup battery in slot #6, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup battery in slot #7, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup battery in slot #8, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup battery in slot #9, moving to next slot to attempt pickup
+ComponentInventory ERROR: battery inventory is empty! Please refill
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick-and-Place nozzle WARNING: Max depth inside grid pocket reached!
+Pick N Place: Failed to pickup battery in slot #1, moving to next slot to attempt pickup
+Vacuum  Off
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.5700889001785]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up buzzer #1 from buzzer inventory grid
+Vacuum On
+Pick N Place: Picked up [buzzer] from slot [1]
+Placing component [buzzer] in Coordinates: [182.8480250909045, -405.1683255468033, 152.17008890017848]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up button #1 from button inventory grid
+Vacuum On
+Pick N Place: Picked up [button] from slot [1]
+Placing component [button] in Coordinates: [237.97872509090453, -362.7376255468033, 149.87008890017847]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.5700889001785]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up buzzer #1 from buzzer inventory grid
+Vacuum On
+Pick N Place: Picked up [buzzer] from slot [1]
+Placing component [buzzer] in Coordinates: [182.8480250909045, -345.7069255468033, 152.17008890017848]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up button #1 from button inventory grid
+Vacuum On
+Pick N Place: Picked up [button] from slot [1]
+Placing component [button] in Coordinates: [237.97872509090453, -362.7376255468033, 149.87008890017847]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.5700889001785]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up buzzer #1 from buzzer inventory grid
+Vacuum On
+Pick N Place: Picked up [buzzer] from slot [1]
+Placing component [buzzer] in Coordinates: [182.8480250909045, -345.7069255468033, 152.17008890017848]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up button #1 from button inventory grid
+Vacuum On
+Pick N Place: Picked up [button] from slot [1]
+Placing component [button] in Coordinates: [237.97872509090453, -362.7376255468033, 149.87008890017847]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #2 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [2]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.5700889001785]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up buzzer #2 from buzzer inventory grid
+Vacuum On
+Pick N Place: Picked up [buzzer] from slot [2]
+Placing component [buzzer] in Coordinates: [182.8480250909045, -345.7069255468033, 152.17008890017848]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up button #2 from button inventory grid
+Vacuum On
+Pick N Place: Picked up [button] from slot [2]
+Placing component [button] in Coordinates: [237.97872509090453, -362.7376255468033, 149.87008890017847]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #3 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [3]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.5700889001785]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up buzzer #8 from buzzer inventory grid
+Vacuum On
+Pick N Place: Picked up [buzzer] from slot [8]
+Placing component [buzzer] in Coordinates: [182.8480250909045, -345.7069255468033, 152.17008890017848]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up button #3 from button inventory grid
+Vacuum On
+Pick N Place: Picked up [button] from slot [3]
+Placing component [button] in Coordinates: [237.97872509090453, -362.7376255468033, 149.87008890017847]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #4 from battery inventory grid
+Vacuum On
+Pick-and-Place nozzle WARNING: Max depth inside grid pocket reached!
+Pick N Place: Failed to pickup battery in slot #4, moving to next slot to attempt pickup
+Vacuum  Off
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.5700889001785]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up buzzer #8 from buzzer inventory grid
+Vacuum On
+Pick N Place: Picked up [buzzer] from slot [8]
+Placing component [buzzer] in Coordinates: [182.8480250909045, -345.7069255468033, 152.17008890017848]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up button #4 from button inventory grid
+Vacuum On
+Pick-and-Place nozzle WARNING: Max depth inside grid pocket reached!
+Pick N Place: Failed to pickup button in slot #4, moving to next slot to attempt pickup
+Vacuum  Off
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.5700889001785]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up buzzer #1 from buzzer inventory grid
+Vacuum On
+Pick N Place: Picked up [buzzer] from slot [1]
+Placing component [buzzer] in Coordinates: [182.8480250909045, -345.7069255468033, 152.17008890017848]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up button #1 from button inventory grid
+Vacuum On
+Pick N Place: Picked up [button] from slot [1]
+Placing component [button] in Coordinates: [237.97872509090453, -362.7376255468033, 149.87008890017847]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.5700889001785]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up buzzer #1 from buzzer inventory grid
+Vacuum On
+Pick N Place: Picked up [buzzer] from slot [1]
+Placing component [buzzer] in Coordinates: [182.8480250909045, -345.7069255468033, 152.17008890017848]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up button #1 from button inventory grid
+Vacuum On
+Pick N Place: Picked up [button] from slot [1]
+Placing component [button] in Coordinates: [237.97872509090453, -362.7376255468033, 149.87008890017847]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.5700889001785]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up buzzer #1 from buzzer inventory grid
+Vacuum On
+Pick N Place: Picked up [buzzer] from slot [1]
+Placing component [buzzer] in Coordinates: [182.8480250909045, -345.7069255468033, 152.17008890017848]
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #2 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [2]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.5700889001785]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up buzzer #2 from buzzer inventory grid
+Vacuum On
+Pick N Place: Picked up [buzzer] from slot [2]
+Placing component [buzzer] in Coordinates: [182.8480250909045, -345.7069255468033, 152.17008890017848]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up button #1 from button inventory grid
+Vacuum On
+Pick-and-Place nozzle WARNING: Max depth inside grid pocket reached!
+Pick N Place: Failed to pickup button in slot #1, moving to next slot to attempt pickup
+Vacuum  Off
+Pick N Place: Failed to pickup button in slot #2, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup button in slot #3, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup button in slot #4, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup button in slot #5, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup button in slot #6, moving to next slot to attempt pickup
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.5700889001785]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up buzzer #1 from buzzer inventory grid
+Vacuum On
+Pick N Place: Picked up [buzzer] from slot [1]
+Placing component [buzzer] in Coordinates: [182.8480250909045, -345.7069255468033, 152.17008890017848]
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.5700889001785]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up buzzer #1 from buzzer inventory grid
+Vacuum On
+Pick N Place: Picked up [buzzer] from slot [1]
+Placing component [buzzer] in Coordinates: [182.8480250909045, -345.7069255468033, 152.17008890017848]
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.5700889001785]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up buzzer #1 from buzzer inventory grid
+Vacuum On
+Pick N Place: Picked up [buzzer] from slot [1]
+Placing component [buzzer] in Coordinates: [182.8480250909045, -345.7069255468033, 152.17008890017848]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up button #1 from button inventory grid
+Vacuum On
+Pick N Place: Picked up [button] from slot [1]
+Placing component [button] in Coordinates: [237.97872509090453, -362.7376255468033, 149.87008890017847]
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.76008890017843]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up buzzer #1 from buzzer inventory grid
+Vacuum On
+Pick N Place: Picked up [buzzer] from slot [1]
+Placing component [buzzer] in Coordinates: [182.8480250909045, -345.7069255468033, 152.36008890017843]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up button #1 from button inventory grid
+Vacuum On
+Pick N Place: Picked up [button] from slot [1]
+Placing component [button] in Coordinates: [237.97872509090453, -362.7376255468033, 150.0600889001784]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.76008890017843]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up buzzer #1 from buzzer inventory grid
+Vacuum On
+Pick N Place: Picked up [buzzer] from slot [1]
+Placing component [buzzer] in Coordinates: [182.8480250909045, -345.7069255468033, 152.36008890017843]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up button #1 from button inventory grid
+Vacuum On
+Pick N Place: Picked up [button] from slot [1]
+Placing component [button] in Coordinates: [237.97872509090453, -362.7376255468033, 150.0600889001784]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.76008890017843]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up buzzer #1 from buzzer inventory grid
+Vacuum On
+Pick N Place: Picked up [buzzer] from slot [1]
+Placing component [buzzer] in Coordinates: [182.8480250909045, -345.7069255468033, 152.36008890017843]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up button #1 from button inventory grid
+Vacuum On
+Pick N Place: Picked up [button] from slot [1]
+Placing component [button] in Coordinates: [237.97872509090453, -362.7376255468033, 150.0600889001784]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.76008890017843]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up buzzer #1 from buzzer inventory grid
+Vacuum On
+Pick N Place: Picked up [buzzer] from slot [1]
+Placing component [buzzer] in Coordinates: [182.8480250909045, -345.7069255468033, 152.36008890017843]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up button #1 from button inventory grid
+Vacuum On
+Pick N Place: Picked up [button] from slot [1]
+Placing component [button] in Coordinates: [237.97872509090453, -362.7376255468033, 150.0600889001784]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.76008890017843]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up buzzer #1 from buzzer inventory grid
+Vacuum On
+Pick N Place: Picked up [buzzer] from slot [1]
+Placing component [buzzer] in Coordinates: [182.8480250909045, -345.7069255468033, 152.36008890017843]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up button #1 from button inventory grid
+Vacuum On
+Pick N Place: Picked up [button] from slot [1]
+Placing component [button] in Coordinates: [237.97872509090453, -362.7376255468033, 150.0600889001784]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.76008890017843]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up buzzer #1 from buzzer inventory grid
+Vacuum On
+Pick N Place: Picked up [buzzer] from slot [1]
+Placing component [buzzer] in Coordinates: [182.8480250909045, -345.7069255468033, 151.26008890017843]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up button #1 from button inventory grid
+Vacuum On
+Pick N Place: Picked up [button] from slot [1]
+Placing component [button] in Coordinates: [237.97872509090453, -362.7376255468033, 150.0600889001784]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.76008890017843]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up buzzer #1 from buzzer inventory grid
+Vacuum On
+Pick N Place: Picked up [buzzer] from slot [1]
+Placing component [buzzer] in Coordinates: [182.8480250909045, -345.7069255468033, 151.26008890017843]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up button #1 from button inventory grid
+Vacuum On
+Pick N Place: Picked up [button] from slot [1]
+Placing component [button] in Coordinates: [237.97872509090453, -362.7376255468033, 150.0600889001784]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.76008890017843]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up buzzer #1 from buzzer inventory grid
+Vacuum On
+Pick N Place: Picked up [buzzer] from slot [1]
+Placing component [buzzer] in Coordinates: [182.8480250909045, -345.7069255468033, 151.26008890017843]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up button #1 from button inventory grid
+Vacuum On
+Pick N Place: Picked up [button] from slot [1]
+Placing component [button] in Coordinates: [237.97872509090453, -362.7376255468033, 150.0600889001784]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.76008890017843]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up buzzer #1 from buzzer inventory grid
+Vacuum On
+Pick N Place: Picked up [buzzer] from slot [1]
+Placing component [buzzer] in Coordinates: [182.8480250909045, -345.7069255468033, 151.26008890017843]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up button #1 from button inventory grid
+Vacuum On
+Pick N Place: Picked up [button] from slot [1]
+Placing component [button] in Coordinates: [237.97872509090453, -362.7376255468033, 150.0600889001784]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick-and-Place nozzle WARNING: Max depth inside grid pocket reached!
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.76008890017843]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up buzzer #1 from buzzer inventory grid
+Vacuum On
+Pick N Place: Picked up [buzzer] from slot [1]
+Placing component [buzzer] in Coordinates: [182.8480250909045, -345.7069255468033, 149.76008890017843]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up button #1 from button inventory grid
+Vacuum On
+Pick N Place: Picked up [button] from slot [1]
+Placing component [button] in Coordinates: [237.97872509090453, -362.7376255468033, 150.0600889001784]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.76008890017843]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up buzzer #1 from buzzer inventory grid
+Vacuum On
+Pick N Place: Picked up [buzzer] from slot [1]
+Placing component [buzzer] in Coordinates: [182.8480250909045, -345.7069255468033, 147.76008890017843]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up button #1 from button inventory grid
+Vacuum On
+Pick N Place: Picked up [button] from slot [1]
+Placing component [button] in Coordinates: [237.97872509090453, -362.7376255468033, 150.0600889001784]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #2 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [2]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.76008890017843]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up buzzer #8 from buzzer inventory grid
+Vacuum On
+Pick N Place: Picked up [buzzer] from slot [8]
+Placing component [buzzer] in Coordinates: [182.8480250909045, -345.7069255468033, 147.76008890017843]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up button #2 from button inventory grid
+Vacuum On
+Pick N Place: Picked up [button] from slot [2]
+Placing component [button] in Coordinates: [237.97872509090453, -362.7376255468033, 150.0600889001784]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #3 from battery inventory grid
+Vacuum On
+Pick-and-Place nozzle WARNING: Max depth inside grid pocket reached!
+Pick N Place: Failed to pickup battery in slot #3, moving to next slot to attempt pickup
+Vacuum  Off
+Pick N Place: Failed to pickup battery in slot #4, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup battery in slot #5, moving to next slot to attempt pickup
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.76008890017843]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up buzzer #8 from buzzer inventory grid
+Vacuum On
+Pick N Place: Picked up [buzzer] from slot [8]
+Placing component [buzzer] in Coordinates: [182.8480250909045, -345.7069255468033, 147.76008890017843]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up button #3 from button inventory grid
+Vacuum On
+Pick-and-Place nozzle WARNING: Max depth inside grid pocket reached!
+Pick N Place: Failed to pickup button in slot #3, moving to next slot to attempt pickup
+Vacuum  Off
+Placing component [button] in Coordinates: [237.97872509090453, -362.7376255468033, 150.0600889001784]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick-and-Place nozzle WARNING: Max depth inside grid pocket reached!
+Pick N Place: Failed to pickup battery in slot #1, moving to next slot to attempt pickup
+Vacuum  Off
+Pick N Place: Failed to pickup battery in slot #2, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup battery in slot #3, moving to next slot to attempt pickup
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.76008890017843]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up buzzer #8 from buzzer inventory grid
+Vacuum On
+Pick N Place: Picked up [buzzer] from slot [8]
+Placing component [buzzer] in Coordinates: [182.8480250909045, -345.7069255468033, 147.76008890017843]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up button #1 from button inventory grid
+Vacuum On
+Pick-and-Place nozzle WARNING: Max depth inside grid pocket reached!
+Pick N Place: Failed to pickup button in slot #1, moving to next slot to attempt pickup
+Vacuum  Off
+Placing component [button] in Coordinates: [237.97872509090453, -362.7376255468033, 150.0600889001784]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.76008890017843]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up buzzer #8 from buzzer inventory grid
+Vacuum On
+Pick N Place: Picked up [buzzer] from slot [8]
+Placing component [buzzer] in Coordinates: [182.8480250909045, -345.7069255468033, 147.76008890017843]
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick-and-Place nozzle WARNING: Max depth inside grid pocket reached!
+Pick N Place: Failed to pickup battery in slot #1, moving to next slot to attempt pickup
+Vacuum  Off
+Pick N Place: Failed to pickup battery in slot #2, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup battery in slot #3, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup battery in slot #4, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup battery in slot #5, moving to next slot to attempt pickup
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick-and-Place nozzle WARNING: Max depth inside grid pocket reached!
+Pick N Place: Failed to pickup battery in slot #1, moving to next slot to attempt pickup
+Vacuum  Off
+Pick N Place: Failed to pickup battery in slot #2, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup battery in slot #3, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup battery in slot #4, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup battery in slot #5, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup battery in slot #6, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup battery in slot #7, moving to next slot to attempt pickup
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #8 from battery inventory grid
+Vacuum On
+Pick-and-Place nozzle WARNING: Max depth inside grid pocket reached!
+Pick N Place: Failed to pickup battery in slot #8, moving to next slot to attempt pickup
+Vacuum  Off
+Pick N Place: Failed to pickup battery in slot #9, moving to next slot to attempt pickup
+ComponentInventory ERROR: battery inventory is empty! Please refill
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick-and-Place nozzle WARNING: Max depth inside grid pocket reached!
+Pick N Place: Failed to pickup battery in slot #1, moving to next slot to attempt pickup
+Vacuum  Off
+Pick N Place: Failed to pickup battery in slot #2, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup battery in slot #3, moving to next slot to attempt pickup
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick-and-Place nozzle WARNING: Max depth inside grid pocket reached!
+Pick N Place: Failed to pickup battery in slot #1, moving to next slot to attempt pickup
+Vacuum  Off
+Pick N Place: Failed to pickup battery in slot #2, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup battery in slot #3, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup battery in slot #4, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup battery in slot #5, moving to next slot to attempt pickup
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.5900889001785]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up buzzer #1 from buzzer inventory grid
+Vacuum On
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.5900889001785]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up buzzer #1 from buzzer inventory grid
+Vacuum On
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.5900889001785]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up buzzer #1 from buzzer inventory grid
+Vacuum On
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.5900889001785]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up buzzer #1 from buzzer inventory grid
+Vacuum On
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.5900889001785]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up buzzer #2 from buzzer inventory grid
+Vacuum On
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.5900889001785]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up buzzer #2 from buzzer inventory grid
+Vacuum On
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick-and-Place nozzle WARNING: Max depth inside grid pocket reached!
+Pick N Place: Failed to pickup battery in slot #1, moving to next slot to attempt pickup
+Vacuum  Off
+Pick N Place: Failed to pickup battery in slot #2, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup battery in slot #3, moving to next slot to attempt pickup
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.5900889001785]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up buzzer #1 from buzzer inventory grid
+Vacuum On
+Pick-and-Place nozzle WARNING: Max depth inside grid pocket reached!
+Pick N Place: Failed to pickup buzzer in slot #1, moving to next slot to attempt pickup
+Vacuum  Off
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.67008890017846]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up buzzer #1 from buzzer inventory grid
+Vacuum On
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.67008890017846]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up buzzer #1 from buzzer inventory grid
+Vacuum On
+Pick-and-Place nozzle WARNING: Max depth inside grid pocket reached!
+Pick N Place: Failed to pickup buzzer in slot #1, moving to next slot to attempt pickup
+Vacuum  Off
+Pick N Place: Failed to pickup buzzer in slot #2, moving to next slot to attempt pickup
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #2 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [2]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.67008890017846]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up buzzer #3 from buzzer inventory grid
+Vacuum On
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick-and-Place nozzle WARNING: Max depth inside grid pocket reached!
+Pick N Place: Failed to pickup battery in slot #1, moving to next slot to attempt pickup
+Vacuum  Off
+Pick N Place: Failed to pickup battery in slot #2, moving to next slot to attempt pickup
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.67008890017846]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up buzzer #1 from buzzer inventory grid
+Vacuum On
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.67008890017846]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up buzzer #1 from buzzer inventory grid
+Vacuum On
+Pick N Place: Picked up [buzzer] from slot [1]
+Placing component [buzzer] in Coordinates: [182.8480250909045, -345.7069255468033, 147.67008890017846]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up button #1 from button inventory grid
+Vacuum On
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.67008890017846]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up buzzer #1 from buzzer inventory grid
+Vacuum On
+Pick N Place: Picked up [buzzer] from slot [1]
+Placing component [buzzer] in Coordinates: [182.8480250909045, -345.7069255468033, 147.67008890017846]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up button #1 from button inventory grid
+Vacuum On
+Pick N Place: Picked up [button] from slot [1]
+Placing component [button] in Coordinates: [237.97872509090453, -362.7376255468033, 149.97008890017844]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.67008890017846]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up buzzer #1 from buzzer inventory grid
+Vacuum On
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.67008890017846]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up buzzer #1 from buzzer inventory grid
+Vacuum On
+Pick N Place: Picked up [buzzer] from slot [1]
+Placing component [buzzer] in Coordinates: [182.8480250909045, -345.7069255468033, 147.67008890017846]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up button #1 from button inventory grid
+Vacuum On
+Pick N Place: Picked up [button] from slot [1]
+Placing component [button] in Coordinates: [237.97872509090453, -362.7376255468033, 149.97008890017844]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.67008890017846]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up buzzer #1 from buzzer inventory grid
+Vacuum On
+Pick N Place: Picked up [buzzer] from slot [1]
+Placing component [buzzer] in Coordinates: [182.8480250909045, -345.7069255468033, 147.67008890017846]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up button #1 from button inventory grid
+Vacuum On
+Pick N Place: Picked up [button] from slot [1]
+Placing component [button] in Coordinates: [237.97872509090453, -362.7376255468033, 149.97008890017844]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.67008890017846]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up buzzer #1 from buzzer inventory grid
+Vacuum On
+Pick N Place: Picked up [buzzer] from slot [1]
+Placing component [buzzer] in Coordinates: [182.8480250909045, -345.7069255468033, 147.67008890017846]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up button #1 from button inventory grid
+Vacuum On
+Pick N Place: Picked up [button] from slot [1]
+Placing component [button] in Coordinates: [237.97872509090453, -362.7376255468033, 149.97008890017844]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #2 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [2]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.67008890017846]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up buzzer #8 from buzzer inventory grid
+Vacuum On
+Pick N Place: Picked up [buzzer] from slot [8]
+Placing component [buzzer] in Coordinates: [182.8480250909045, -345.7069255468033, 147.67008890017846]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up button #2 from button inventory grid
+Vacuum On
+Pick N Place: Picked up [button] from slot [2]
+Placing component [button] in Coordinates: [237.97872509090453, -362.7376255468033, 149.97008890017844]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #3 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [3]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.67008890017846]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up buzzer #8 from buzzer inventory grid
+Vacuum On
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.67008890017846]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up buzzer #1 from buzzer inventory grid
+Vacuum On
+Pick N Place: Picked up [buzzer] from slot [1]
+Placing component [buzzer] in Coordinates: [182.8480250909045, -345.7069255468033, 147.67008890017846]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up button #1 from button inventory grid
+Vacuum On
+Pick N Place: Picked up [button] from slot [1]
+Placing component [button] in Coordinates: [237.97872509090453, -362.7376255468033, 149.97008890017844]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.67008890017846]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up potentiometer #1 from potentiometer inventory grid
+Vacuum On
+Pick N Place: Picked up [potentiometer] from slot [1]
+Placing component [potentiometer] in Coordinates: [237.97872509090453, -375.4376255468033, 148.88508890017846]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up led #1 from led inventory grid
+Vacuum On
+Pick N Place: Picked up [led] from slot [1]
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.67008890017846]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up potentiometer #1 from potentiometer inventory grid
+Vacuum On
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.67008890017846]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up potentiometer #1 from potentiometer inventory grid
+Vacuum On
+Pick N Place: Picked up [potentiometer] from slot [1]
+Placing component [potentiometer] in Coordinates: [237.97872509090453, -375.4376255468033, 148.88508890017846]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up led #1 from led inventory grid
+Vacuum On
+Pick N Place: Picked up [led] from slot [1]
+Placing component [led] in Coordinates: [182.8480250909045, -405.1683255468033, 143.87008890017844]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick-and-Place nozzle WARNING: Max depth inside grid pocket reached!
+Pick N Place: Failed to pickup battery in slot #1, moving to next slot to attempt pickup
+Vacuum  Off
+Pick N Place: Failed to pickup battery in slot #2, moving to next slot to attempt pickup
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.67008890017846]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up potentiometer #1 from potentiometer inventory grid
+Vacuum On
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #4 from battery inventory grid
+Vacuum On
+Pick-and-Place nozzle WARNING: Max depth inside grid pocket reached!
+Pick N Place: Failed to pickup battery in slot #4, moving to next slot to attempt pickup
+Vacuum  Off
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.67008890017846]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up buzzer #1 from buzzer inventory grid
+Vacuum On
+Pick N Place: Picked up [buzzer] from slot [1]
+Placing component [buzzer] in Coordinates: [182.8480250909045, -345.7069255468033, 147.67008890017846]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up button #1 from button inventory grid
+Vacuum On
+Pick N Place: Picked up [button] from slot [1]
+Placing component [button] in Coordinates: [237.97872509090453, -362.7376255468033, 149.97008890017844]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.3300889001786]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up buzzer #1 from buzzer inventory grid
+Vacuum On
+Pick N Place: Picked up [buzzer] from slot [1]
+Placing component [buzzer] in Coordinates: [182.8480250909045, -345.7069255468033, 147.3300889001786]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up button #1 from button inventory grid
+Vacuum On
+Pick N Place: Picked up [button] from slot [1]
+Placing component [button] in Coordinates: [237.97872509090453, -362.7376255468033, 149.63008890017858]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.3300889001786]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up potentiometer #1 from potentiometer inventory grid
+Vacuum On
+Pick N Place: Picked up [potentiometer] from slot [1]
+Placing component [potentiometer] in Coordinates: [237.97872509090453, -375.4376255468033, 148.5450889001786]
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick-and-Place nozzle WARNING: Max depth inside grid pocket reached!
+Pick N Place: Failed to pickup battery in slot #1, moving to next slot to attempt pickup
+Vacuum  Off
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.3300889001786]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up potentiometer #1 from potentiometer inventory grid
+Vacuum On
+Pick N Place: Picked up [potentiometer] from slot [1]
+Placing component [potentiometer] in Coordinates: [237.97872509090453, -375.4376255468033, 148.5450889001786]
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick-and-Place nozzle WARNING: Max depth inside grid pocket reached!
+Pick N Place: Failed to pickup battery in slot #1, moving to next slot to attempt pickup
+Vacuum  Off
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.3300889001786]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up potentiometer #1 from potentiometer inventory grid
+Vacuum On
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #3 from battery inventory grid
+Vacuum On
+Pick-and-Place nozzle WARNING: Max depth inside grid pocket reached!
+Pick N Place: Failed to pickup battery in slot #3, moving to next slot to attempt pickup
+Vacuum  Off
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.3300889001786]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up potentiometer #1 from potentiometer inventory grid
+Vacuum On
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.3300889001786]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up potentiometer #1 from potentiometer inventory grid
+Vacuum On
+Pick N Place: Picked up [potentiometer] from slot [1]
+Placing component [potentiometer] in Coordinates: [237.97872509090453, -375.4376255468033, 148.5450889001786]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up led #1 from led inventory grid
+Vacuum On
+Pick-and-Place nozzle WARNING: Max depth inside grid pocket reached!
+Pick N Place: Failed to pickup led in slot #1, moving to next slot to attempt pickup
+Vacuum  Off
+Placing component [led] in Coordinates: [182.8480250909045, -405.1683255468033, 143.53008890017858]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.3300889001786]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up potentiometer #1 from potentiometer inventory grid
+Vacuum On
+Pick N Place: Picked up [potentiometer] from slot [1]
+Placing component [potentiometer] in Coordinates: [237.97872509090453, -375.4376255468033, 148.5450889001786]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up led #1 from led inventory grid
+Vacuum On
+Pick-and-Place nozzle WARNING: Max depth inside grid pocket reached!
+Pick N Place: Failed to pickup led in slot #1, moving to next slot to attempt pickup
+Vacuum  Off
+Pick N Place: Failed to pickup led in slot #2, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup led in slot #3, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup led in slot #4, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup led in slot #5, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup led in slot #6, moving to next slot to attempt pickup
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.3300889001786]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up potentiometer #1 from potentiometer inventory grid
+Vacuum On
+Pick N Place: Picked up [potentiometer] from slot [1]
+Placing component [potentiometer] in Coordinates: [237.97872509090453, -375.4376255468033, 148.5450889001786]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up led #1 from led inventory grid
+Vacuum On
+Pick-and-Place nozzle WARNING: Max depth inside grid pocket reached!
+Pick N Place: Failed to pickup led in slot #1, moving to next slot to attempt pickup
+Vacuum  Off
+Pick N Place: Failed to pickup led in slot #2, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup led in slot #3, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup led in slot #4, moving to next slot to attempt pickup
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.3300889001786]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up potentiometer #1 from potentiometer inventory grid
+Vacuum On
+Pick N Place: Picked up [potentiometer] from slot [1]
+Placing component [potentiometer] in Coordinates: [237.97872509090453, -375.4376255468033, 148.5450889001786]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up led #1 from led inventory grid
+Vacuum On
+Pick N Place: Picked up [led] from slot [1]
+Placing component [led] in Coordinates: [182.8480250909045, -405.1683255468033, 143.53008890017858]
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.3300889001786]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up potentiometer #1 from potentiometer inventory grid
+Vacuum On
+Pick N Place: Picked up [potentiometer] from slot [1]
+Placing component [potentiometer] in Coordinates: [237.97872509090453, -375.4376255468033, 148.5450889001786]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up led #1 from led inventory grid
+Vacuum On
+Pick-and-Place nozzle WARNING: Max depth inside grid pocket reached!
+Pick N Place: Failed to pickup led in slot #1, moving to next slot to attempt pickup
+Vacuum  Off
+Pick N Place: Failed to pickup led in slot #2, moving to next slot to attempt pickup
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.3300889001786]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up potentiometer #1 from potentiometer inventory grid
+Vacuum On
+Pick N Place: Picked up [potentiometer] from slot [1]
+Placing component [potentiometer] in Coordinates: [237.97872509090453, -375.4376255468033, 148.5450889001786]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up led #1 from led inventory grid
+Vacuum On
+Pick-and-Place nozzle WARNING: Max depth inside grid pocket reached!
+Pick N Place: Failed to pickup led in slot #1, moving to next slot to attempt pickup
+Vacuum  Off
+Pick N Place: Failed to pickup led in slot #2, moving to next slot to attempt pickup
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.3300889001786]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up potentiometer #1 from potentiometer inventory grid
+Vacuum On
+Pick N Place: Picked up [potentiometer] from slot [1]
+Placing component [potentiometer] in Coordinates: [237.97872509090453, -375.4376255468033, 148.5450889001786]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up led #1 from led inventory grid
+Vacuum On
+Pick-and-Place nozzle WARNING: Max depth inside grid pocket reached!
+Pick N Place: Failed to pickup led in slot #1, moving to next slot to attempt pickup
+Vacuum  Off
+Pick N Place: Failed to pickup led in slot #2, moving to next slot to attempt pickup
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.3300889001786]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up potentiometer #1 from potentiometer inventory grid
+Vacuum On
+Pick N Place: Picked up [potentiometer] from slot [1]
+Placing component [potentiometer] in Coordinates: [237.97872509090453, -375.4376255468033, 148.5450889001786]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up led #1 from led inventory grid
+Vacuum On
+Pick-and-Place nozzle WARNING: Max depth inside grid pocket reached!
+Pick N Place: Failed to pickup led in slot #1, moving to next slot to attempt pickup
+Vacuum  Off
+Pick N Place: Failed to pickup led in slot #2, moving to next slot to attempt pickup
+Pick N Place: Failed to pickup led in slot #3, moving to next slot to attempt pickup
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.3300889001786]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up potentiometer #1 from potentiometer inventory grid
+Vacuum On
+Pick N Place: Picked up [potentiometer] from slot [1]
+Placing component [potentiometer] in Coordinates: [237.97872509090453, -375.4376255468033, 148.5450889001786]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up led #1 from led inventory grid
+Vacuum On
+Pick N Place: Picked up [led] from slot [1]
+Placing component [led] in Coordinates: [182.8480250909045, -405.1683255468033, 143.53008890017858]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.3300889001786]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up potentiometer #1 from potentiometer inventory grid
+Vacuum On
+Pick N Place: Picked up [potentiometer] from slot [1]
+Placing component [potentiometer] in Coordinates: [237.97872509090453, -375.4376255468033, 148.5450889001786]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up led #1 from led inventory grid
+Vacuum On
+Pick N Place: Picked up [led] from slot [1]
+Placing component [led] in Coordinates: [182.8480250909045, -405.1683255468033, 143.53008890017858]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #2 from battery inventory grid
+Vacuum On
+Pick-and-Place nozzle WARNING: Max depth inside grid pocket reached!
+Pick N Place: Failed to pickup battery in slot #2, moving to next slot to attempt pickup
+Vacuum  Off
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.9300889001786]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up potentiometer #2 from potentiometer inventory grid
+Vacuum On
+Pick N Place: Picked up [potentiometer] from slot [2]
+Placing component [potentiometer] in Coordinates: [237.97872509090453, -375.4376255468033, 148.5450889001786]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up led #2 from led inventory grid
+Vacuum On
+Pick N Place: Picked up [led] from slot [2]
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 142.9300889001786]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up potentiometer #1 from potentiometer inventory grid
+Vacuum On
+Pick N Place: Picked up [potentiometer] from slot [1]
+Placing component [potentiometer] in Coordinates: [237.97872509090453, -375.4376255468033, 148.5450889001786]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up led #1 from led inventory grid
+Vacuum On
+Pick N Place: Picked up [led] from slot [1]
+Placing component [led] in Coordinates: [182.8480250909045, -405.1683255468033, 143.53008890017858]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #2 from battery inventory grid
+Vacuum On
+Pick-and-Place nozzle WARNING: Max depth inside grid pocket reached!
+Pick N Place: Failed to pickup battery in slot #2, moving to next slot to attempt pickup
+Vacuum  Off
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 142.9300889001786]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up buzzer #1 from buzzer inventory grid
+Vacuum On
+Pick N Place: Picked up [buzzer] from slot [1]
+Placing component [buzzer] in Coordinates: [182.8480250909045, -345.7069255468033, 147.3300889001786]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up button #1 from button inventory grid
+Vacuum On
+Pick N Place: Picked up [button] from slot [1]
+Placing component [button] in Coordinates: [237.97872509090453, -362.7376255468033, 149.63008890017858]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.3700889001786]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up buzzer #1 from buzzer inventory grid
+Vacuum On
+Pick N Place: Picked up [buzzer] from slot [1]
+Placing component [buzzer] in Coordinates: [182.8480250909045, -345.7069255468033, 147.3700889001786]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up button #1 from button inventory grid
+Vacuum On
+Pick N Place: Picked up [button] from slot [1]
+Placing component [button] in Coordinates: [237.97872509090453, -362.7376255468033, 149.67008890017857]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 142.85008890017878]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up potentiometer #1 from potentiometer inventory grid
+Vacuum On
+Pick N Place: Picked up [potentiometer] from slot [1]
+Placing component [potentiometer] in Coordinates: [237.97872509090453, -375.4376255468033, 148.06508890017878]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up led #1 from led inventory grid
+Vacuum On
+Pick-and-Place nozzle WARNING: Max depth inside grid pocket reached!
+Pick N Place: Failed to pickup led in slot #1, moving to next slot to attempt pickup
+Vacuum  Off
+Placing component [led] in Coordinates: [182.8480250909045, -405.1683255468033, 143.05008890017876]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 142.85008890017878]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up potentiometer #1 from potentiometer inventory grid
+Vacuum On
+Pick N Place: Picked up [potentiometer] from slot [1]
+Placing component [potentiometer] in Coordinates: [237.97872509090453, -375.4376255468033, 148.06508890017878]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up led #1 from led inventory grid
+Vacuum On
+Pick-and-Place nozzle WARNING: Max depth inside grid pocket reached!
+Pick N Place: Failed to pickup led in slot #1, moving to next slot to attempt pickup
+Vacuum  Off
+Placing component [led] in Coordinates: [182.8480250909045, -405.1683255468033, 143.05008890017876]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 142.85008890017878]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up potentiometer #1 from potentiometer inventory grid
+Vacuum On
+Pick N Place: Picked up [potentiometer] from slot [1]
+Placing component [potentiometer] in Coordinates: [237.97872509090453, -375.4376255468033, 148.06508890017878]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up led #1 from led inventory grid
+Vacuum On
+Pick-and-Place nozzle WARNING: Max depth inside grid pocket reached!
+Pick N Place: Failed to pickup led in slot #1, moving to next slot to attempt pickup
+Vacuum  Off
+Placing component [led] in Coordinates: [182.8480250909045, -405.1683255468033, 143.05008890017876]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 142.85008890017878]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up potentiometer #1 from potentiometer inventory grid
+Vacuum On
+Pick N Place: Picked up [potentiometer] from slot [1]
+Placing component [potentiometer] in Coordinates: [237.97872509090453, -375.4376255468033, 148.06508890017878]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up led #1 from led inventory grid
+Vacuum On
+Pick N Place: Picked up [led] from slot [1]
+Placing component [led] in Coordinates: [182.8480250909045, -405.1683255468033, 143.05008890017876]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 142.85008890017878]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up potentiometer #1 from potentiometer inventory grid
+Vacuum On
+Pick N Place: Picked up [potentiometer] from slot [1]
+Placing component [potentiometer] in Coordinates: [237.97872509090453, -375.4376255468033, 148.06508890017878]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up led #1 from led inventory grid
+Vacuum On
+Pick N Place: Picked up [led] from slot [1]
+Placing component [led] in Coordinates: [182.8480250909045, -405.1683255468033, 143.55008890017876]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #2 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [2]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.41008890017855]
+Placed Component Successfully
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.41008890017855]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up potentiometer #1 from potentiometer inventory grid
+Vacuum On
+Pick N Place: Picked up [potentiometer] from slot [1]
+Placing component [potentiometer] in Coordinates: [237.97872509090453, -375.4376255468033, 148.62508890017855]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up led #1 from led inventory grid
+Vacuum On
+Pick-and-Place nozzle WARNING: Max depth inside grid pocket reached!
+Pick N Place: Failed to pickup led in slot #1, moving to next slot to attempt pickup
+Vacuum  Off
+Placing component [led] in Coordinates: [182.8480250909045, -405.1683255468033, 144.11008890017854]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.48008890017854]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up potentiometer #1 from potentiometer inventory grid
+Vacuum On
+Pick N Place: Picked up [potentiometer] from slot [1]
+Placing component [potentiometer] in Coordinates: [237.97872509090453, -375.4376255468033, 148.69508890017855]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up led #1 from led inventory grid
+Vacuum On
+Pick N Place: Picked up [led] from slot [1]
+Placing component [led] in Coordinates: [182.8480250909045, -405.1683255468033, 144.18008890017853]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.48008890017854]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up buzzer #1 from buzzer inventory grid
+Vacuum On
+Pick N Place: Picked up [buzzer] from slot [1]
+Placing component [buzzer] in Coordinates: [182.8480250909045, -345.7069255468033, 147.48008890017854]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up button #1 from button inventory grid
+Vacuum On
+Pick N Place: Picked up [button] from slot [1]
+Placing component [button] in Coordinates: [237.97872509090453, -362.7376255468033, 149.78008890017853]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.48008890017854]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up buzzer #1 from buzzer inventory grid
+Vacuum On
+Pick N Place: Picked up [buzzer] from slot [1]
+Placing component [buzzer] in Coordinates: [182.8480250909045, -345.7069255468033, 147.48008890017854]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up button #1 from button inventory grid
+Vacuum On
+Pick N Place: Picked up [button] from slot [1]
+Placing component [button] in Coordinates: [237.97872509090453, -362.7376255468033, 149.78008890017853]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Picked up [battery] from slot [1]
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.47008890017855]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up buzzer #1 from buzzer inventory grid
+Pick-and-Place - Schematic assembly started...
+Pick-and-Place - Closing and cycling vice...
+Pick-and-Place - Moving to standby waypoint...
+Pick-and-Place - Starting component assembly sequence...
+Pick-and-Place: 1/3
+Picking up battery #1 from battery inventory grid
+Vacuum On
+Pick N Place: Failed to pickup battery in slot #1, moving to next slot to attempt pickup
+Vacuum  Off
+Placing component [battery] in Coordinates: [233.64802509090453, -405.1683255468033, 143.47008890017855]
+Placed Component Successfully
+Pick-and-Place: 2/3
+Picking up buzzer #1 from buzzer inventory grid
+Vacuum On
+Pick N Place: Picked up [buzzer] from slot [1]
+Placing component [buzzer] in Coordinates: [182.8480250909045, -345.7069255468033, 147.47008890017855]
+Placed Component Successfully
+Pick-and-Place: 3/3
+Picking up button #1 from button inventory grid
+Vacuum On
+Pick N Place: Picked up [button] from slot [1]
+Placing component [button] in Coordinates: [237.97872509090453, -362.7376255468033, 149.77008890017854]
+Placed Component Successfully
+Pick-and-Place - Assembly complete! Returning to standby...

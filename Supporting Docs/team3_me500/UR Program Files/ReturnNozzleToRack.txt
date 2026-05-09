@@ -1,0 +1,13 @@
+ Program
+   Robot Program
+     MoveJ
+       standby
+       liftNozzle
+     MoveL
+       atNozzle
+       Wait: 0.4
+       Set DO[0]=Off
+       Wait: 0.4
+       nearNozzle
+     MoveJ
+       standby
